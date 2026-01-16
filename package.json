@@ -1,5 +1,5 @@
 {
-  "name": "monopoly",
+  "name": "Sora-Watermark-Remover",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -13,24 +13,27 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "react": "18",
-    "react-dom": "18",
-    "next": "14.2.3",
     "animejs": "3.2.2",
-    "matter-js": "0.19.0",
     "bulma": "1.0.1",
+    "matter-js": "0.19.0",
+    "next": "^14.2.35",
+    "react": "18",
     "react-confetti": "^6.1.0",
+    "react-dom": "18",
     "react-use": "^17.5.0"
   },
   "devDependencies": {
-    "typescript": "5",
+    "@types/animejs": "3.1.12",
+    "@types/matter-js": "0.19.6",
     "@types/node": "20",
     "@types/react": "18",
     "@types/react-dom": "18",
     "eslint": "8",
-    "eslint-config-next": "14.2.3",
+    "eslint-config-next": "^14.2.35",
     "postcss": "8",
-    "@types/animejs": "3.1.12",
-    "@types/matter-js": "0.19.6"
+    "typescript": "5"
+  },
+  "overrides": {
+    "glob": "^10.5.0"
   }
 }

@@ -1,27 +1,24 @@
-# Next.js Project Setup
+# Sora HD Link Helper
 
-This is a template repository for a Next.js project.
+Minimal client-side helper that takes an official Sora share link and tries to extract the direct MP4 URL (no re-encoding, no server-side proxy).
 
-It has been pre-configured with:
-- TypeScript
-- Bulma for styling
-- A basic file structure
+Notes:
+- Client-side fetch may hit CORS; the app falls back to free public proxies (unreliable/rate-limited).
+- This may break anytime if OpenAI changes the share page/CDN/auth.
 
-## How to Use
+## Tech
 
-This repository is intended to be used with a setup script, such as `setup-next-project.ps1`.
+- Next.js App Router + TypeScript
+- Bulma (with a small dark theme layer)
 
-1. Run the script.
-2. It will clone this repository.
-3. It will install the dependencies.
-4. You will be ready to start developing.
-
-## Getting Started with Development
-
-Once the setup script is complete, you can run the development server:
+## Dev
 
 ```bash
+npm install
 npm run dev
 ```
 
-This will start the Next.js development server with Turbopack enabled for faster performance. Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 and paste a Sora share link like:
+
+- https://sora.openai.com/p/s_xxxxxxxx
+- https://sora.chatgpt.com/p/s_xxxxxxxx

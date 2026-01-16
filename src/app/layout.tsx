@@ -3,8 +3,9 @@ import "./globals.css";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "monopoly",
-  description: "A project named monopoly",
+  title: "Sora HD Link Helper",
+  description:
+    "Client-side helper to extract the direct MP4 from a Sora share link (may break if OpenAI changes the page).",
 };
 
 export default function RootLayout({
@@ -30,4 +31,5 @@ export default function RootLayout({
     </html>
   );
 }
+
 
